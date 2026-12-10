@@ -5,4 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/mayankwane/LeetCode-Questions/tree/master/0006-zigzag-conversion) |
+| [0242-valid-anagram](https://github.com/mayankwane/LeetCode-Questions/tree/master/0242-valid-anagram) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/mayankwane/LeetCode-Questions/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/mayankwane/LeetCode-Questions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
