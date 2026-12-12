@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/mayankwane/LeetCode-Questions/tree/master/0006-zigzag-conversion) |
+| [0014-longest-common-prefix](https://github.com/mayankwane/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/mayankwane/LeetCode-Questions/tree/master/0242-valid-anagram) |
 ## Hash Table
 |  |
@@ -14,4 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/mayankwane/LeetCode-Questions/tree/master/0242-valid-anagram) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/mayankwane/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/mayankwane/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
