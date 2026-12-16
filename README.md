@@ -19,12 +19,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/mayankwane/LeetCode-Questions/tree/master/0015-3sum) |
 | [0242-valid-anagram](https://github.com/mayankwane/LeetCode-Questions/tree/master/0242-valid-anagram) |
 ## Array
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mayankwane/LeetCode-Questions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/mayankwane/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/mayankwane/LeetCode-Questions/tree/master/0015-3sum) |
 ## Trie
 |  |
 | ------- |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mayankwane/LeetCode-Questions/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/mayankwane/LeetCode-Questions/tree/master/0015-3sum) |
 ## Greedy
 |  |
 | ------- |
