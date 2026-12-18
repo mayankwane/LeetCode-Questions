@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/mayankwane/LeetCode-Questions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/mayankwane/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/mayankwane/LeetCode-Questions/tree/master/0242-valid-anagram) |
+| [1143-longest-common-subsequence](https://github.com/mayankwane/LeetCode-Questions/tree/master/1143-longest-common-subsequence) |
 ## Hash Table
 |  |
 | ------- |
@@ -80,8 +81,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mayankwane/LeetCode-Questions/tree/master/0005-longest-palindromic-substring) |
+| [1143-longest-common-subsequence](https://github.com/mayankwane/LeetCode-Questions/tree/master/1143-longest-common-subsequence) |
 ## Manacher
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mayankwane/LeetCode-Questions/tree/master/0005-longest-palindromic-substring) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/mayankwane/LeetCode-Questions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
