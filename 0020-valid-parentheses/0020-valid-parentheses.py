@@ -1,0 +1,24 @@
+
+class Solution:
+    def isValid(self, s):
+
+        stack = []
+
+        brackets = {
+            ')': '(',
+            '}': '{',
+            ']': '['
+        }
+
+        for char in s:
+
+            if char in "({[":
+                stack.append(char)
+
+            else:
+                if not stack or stack[-1] != brackets[char]:
+                    return False
+
+                stack.pop()
+
+        return len(stack) == 0
