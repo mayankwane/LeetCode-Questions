@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/mayankwane/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mayankwane/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/mayankwane/LeetCode-Questions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/mayankwane/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0242-valid-anagram](https://github.com/mayankwane/LeetCode-Questions/tree/master/0242-valid-anagram) |
 | [1143-longest-common-subsequence](https://github.com/mayankwane/LeetCode-Questions/tree/master/1143-longest-common-subsequence) |
 ## Hash Table
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mayankwane/LeetCode-Questions/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/mayankwane/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/mayankwane/LeetCode-Questions/tree/master/1143-longest-common-subsequence) |
 ## Manacher
 |  |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mayankwane/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/mayankwane/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 ## Linked List
 |  |
 | ------- |
@@ -117,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mayankwane/LeetCode-Questions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/mayankwane/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 ## Recursion
 |  |
 | ------- |
