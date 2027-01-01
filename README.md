@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mayankwane/LeetCode-Questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/mayankwane/LeetCode-Questions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/mayankwane/LeetCode-Questions/tree/master/0032-longest-valid-parentheses) |
+| [0038-count-and-say](https://github.com/mayankwane/LeetCode-Questions/tree/master/0038-count-and-say) |
 | [0242-valid-anagram](https://github.com/mayankwane/LeetCode-Questions/tree/master/0242-valid-anagram) |
 | [1143-longest-common-subsequence](https://github.com/mayankwane/LeetCode-Questions/tree/master/1143-longest-common-subsequence) |
 ## Hash Table
